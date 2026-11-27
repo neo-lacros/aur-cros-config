@@ -1,0 +1,13 @@
+{
+  "chromeos": {
+    "configs": [
+      {
+        "identity": {
+          "platform-name": "arch",
+          "frid": "CROS-ARCH"
+        },
+        "name": "cros-arch"
+      }
+    ]
+  }
+}
